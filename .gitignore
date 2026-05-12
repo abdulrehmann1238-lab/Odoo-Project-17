@@ -1,0 +1,6 @@
+# Local server script
+serve.ps1
+
+# System files
+.DS_Store
+Thumbs.db
